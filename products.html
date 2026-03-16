@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yellove Sport Shop | Products</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">YELLOVE <span class="text-white">SPORT</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="brands.html">Brands</a></li>
+          <li class="nav-item"><a class="nav-link" href="offers.html">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link btn btn-yellove py-1 px-3 mt-1 ms-lg-2 text-dark" href="order.html" style="color: #111 !important;">Order Form</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Header -->
+  <div class="container-fluid bg-dark text-white text-center py-5 mb-5" style="background: var(--secondary-color);">
+    <h1 class="display-4 fw-bold">Our <span>Products</span></h1>
+    <p class="lead" style="color: var(--primary-color);">Browse our premium collection</p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="container mb-5">
+    <div class="row mb-4">
+      <div class="col-md-6">
+        <p class="text-muted">Showing all products (36 items)</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <select class="form-select d-inline-block w-auto">
+          <option value="default">Default Sorting</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="rating">Average Rating</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="row mb-5">
+      <div class="col-12 text-center">
+        <div class="btn-group flex-wrap filter-button-group" role="group" aria-label="Product Categories">
+          <button type="button" class="btn btn-outline-dark active mb-2" data-filter="all">All</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Cricket">Cricket</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Football">Football</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Badminton">Badminton</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Fitness">Fitness</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Footwear">Footwear</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Accessories">Accessories</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Basketball">Basketball</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Tennis">Tennis</button>
+          <button type="button" class="btn btn-outline-dark mb-2" data-filter="Volleyball">Volleyball</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="row g-4" id="productsGrid">
+      
+      <!-- Cricket (6 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="4500" data-rating="4.2">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.87LWAClQZ3llN-wWRfe84wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Cricket Bat">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | MRF</div>
+            <h5 class="product-title">MRF English Willow Bat</h5>
+            <div class="product-price">₹4,500</div>
+            <p class="small text-muted mb-3">Premium english willow, perfect balance, used by professionals.</p>
+            <button onclick="orderOnWhatsApp('MRF English Willow Bat', '4500')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="450" data-rating="4.0">
+        <div class="card product-card h-100">
+          <img src="https://prokicksports.com/cdn/shop/products/61iWXEVJeuL._SL1500.jpg?v=1654507228&width=1445" class="card-img-top" alt="Cricket Ball">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | SG</div>
+            <h5 class="product-title">SG Club Leather Ball</h5>
+            <div class="product-price">₹450</div>
+            <p class="small text-muted mb-3">Four-piece construction, alum tanned, high quality core.</p>
+            <button onclick="orderOnWhatsApp('SG Club Leather Ball', '450')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="5200" data-rating="4.1">
+        <div class="card product-card h-100">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.Svt7YsRwkNMle49IXytxTwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Kookaburra Bat">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | Kookaburra</div>
+            <h5 class="product-title">Kookaburra Kahuna Bat</h5>
+            <div class="product-price">₹5,200</div>
+            <p class="small text-muted mb-3">Iconic profile with exceptional hand-crafted power.</p>
+            <button onclick="orderOnWhatsApp('Kookaburra Kahuna Bat', '5200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="1800" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.fncIRKd7miHSJ24R6P4dYwHaHa?w=1500&h=1500&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Cricket Helmet">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | SS</div>
+            <h5 class="product-title">SS Ton Helmet</h5>
+            <div class="product-price">₹1,800</div>
+            <p class="small text-muted mb-3">High-impact protection with excellent ventilation.</p>
+            <button onclick="orderOnWhatsApp('SS Ton Helmet', '1800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="1100" data-rating="4.7">
+        <div class="card product-card h-100">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.paHOaEJsxZt-nyrBIRCk1AHaHY?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Batting Gloves">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | SG</div>
+            <h5 class="product-title">SG Batting Gloves</h5>
+            <div class="product-price">₹1,100</div>
+            <p class="small text-muted mb-3">Premium leather palms and high-density foam protection.</p>
+            <button onclick="orderOnWhatsApp('SG Batting Gloves', '1100')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Cricket" data-price="2400" data-rating="4.8">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.H8FNLeSDHm5Mp4hK3rRs8gHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Kit Bag">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Cricket | MRF</div>
+            <h5 class="product-title">MRF Duffle Kit Bag</h5>
+            <div class="product-price">₹2,400</div>
+            <p class="small text-muted mb-3">Heavy duty nylon bag with shoe and bat compartments.</p>
+            <button onclick="orderOnWhatsApp('MRF Duffle Kit Bag', '2400')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Football (6 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="1200" data-rating="4.7">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1614632537190-23e4146777db?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Football">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Nike</div>
+            <h5 class="product-title">Nike Pro Football</h5>
+            <div class="product-price">₹1,200</div>
+            <p class="small text-muted mb-3">Official match size, superior grip and aerodynamics.</p>
+            <button onclick="orderOnWhatsApp('Nike Pro Football', '1200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="1800" data-rating="4.9">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.twEAvGiBnrP3gqwPbxUb2wHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Adidas Football">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Adidas</div>
+            <h5 class="product-title">Al Rihla Match Ball</h5>
+            <div class="product-price">₹1,800</div>
+            <p class="small text-muted mb-3">Seamless surface for a more predictable trajectory.</p>
+            <button onclick="orderOnWhatsApp('Al Rihla Match Ball', '1800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="3200" data-rating="4.9">
+        <div class="card product-card h-100">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.9tT783AOZvBdP7RgQ1e9zAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Football Studs">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Puma</div>
+            <h5 class="product-title">Future Z Stud Boots</h5>
+            <div class="product-price">₹3,200</div>
+            <p class="small text-muted mb-3">Optimized fit for agility and lightning fast moves.</p>
+            <button onclick="orderOnWhatsApp('Future Z Stud Boots', '3200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="750" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1575361204480-aadea25e6e68?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Football">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Nivia</div>
+            <h5 class="product-title">Dominator Training Ball</h5>
+            <div class="product-price">₹750</div>
+            <p class="small text-muted mb-3">Highly durable rubber outer for tough grounds.</p>
+            <button onclick="orderOnWhatsApp('Dominator Training Ball', '750')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="2100" data-rating="4.5">
+        <div class="card product-card h-100">
+          <img src="https://images.prodirectsport.com/ProductImages/Main/1002967_Main_Thumb_1645725.jpg" class="card-img-top" alt="Goalkeeper Gloves">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Nike</div>
+            <h5 class="product-title">Phantom Goalkeeper Gloves</h5>
+            <div class="product-price">₹2,100</div>
+            <p class="small text-muted mb-3">High-grip latex palms to block any shot safely.</p>
+            <button onclick="orderOnWhatsApp('Phantom Goalkeeper Gloves', '2100')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Football" data-price="600" data-rating="4.1">
+        <div class="card product-card h-100">
+          <img src="https://th.bing.com/th/id/R.1dbaa39e45d937cbe5b3bf4c27cc3c9d?rik=RuWU22DY0lp3QA&riu=http%3a%2f%2fwww.stripe3.com%2fcdn%2fshop%2fproducts%2fPredator_20_League_Shin_Guards_Black_FM2408_01_standard.jpg%3fv%3d1633895702&ehk=gQgG%2bvUMH9WZUBw794aYqRbpeM0HDiD4hamu09VR%2f2o%3d&risl=&pid=ImgRaw&r=0" class="card-img-top" alt="Shin Guards">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Football | Adidas</div>
+            <h5 class="product-title">Tiro Club Shin Guards</h5>
+            <div class="product-price">₹600</div>
+            <p class="small text-muted mb-3">Hard shields with EVA backing for optimal cushioning.</p>
+            <button onclick="orderOnWhatsApp('Tiro Club Shin Guards', '600')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Badminton (4 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Badminton" data-price="4800" data-rating="4.6">
+        <div class="card product-card h-100">
+          <img src="https://www.bing.com/th/id/OIP.GBfw22FU_gkPKf4PBkr8zAAAAA?w=188&h=188&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" class="card-img-top" alt="Badminton">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Badminton | Yonex</div>
+            <h5 class="product-title">Yonex Astrox 88D</h5>
+            <div class="product-price">₹4,800</div>
+            <p class="small text-muted mb-3">Graphite frame optimized for powerful backcourt smashes.</p>
+            <button onclick="orderOnWhatsApp('Yonex Astrox 88D', '4800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Badminton" data-price="2500" data-rating="4.2">
+        <div class="card product-card h-100">
+          <img src="https://www.khelmart.com/pub/media/catalog/product/cache/712b931dac1b924a11d1b7282ad89910/1/_/1_39.jpg" class="card-img-top" alt="Li-Ning Racket">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Badminton | Li-Ning</div>
+            <h5 class="product-title">G-Force Superlite 3600</h5>
+            <div class="product-price">₹2,500</div>
+            <p class="small text-muted mb-3">Ultra-light tension racket for incredibly fast drives.</p>
+            <button onclick="orderOnWhatsApp('G-Force Superlite 3600', '2500')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Badminton" data-price="850" data-rating="4.4">
+        <div class="card product-card h-100">
+          <img src="https://th.bing.com/th/id/OIP.3UYhX1Y-e2uZQNKMob9qewHaHa?w=196&h=196&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top" alt="Shuttlecocks">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Badminton | Yonex</div>
+            <h5 class="product-title">Mavis 350 Nylon Shuttles</h5>
+            <div class="product-price">₹850</div>
+            <p class="small text-muted mb-3">6-piece tube, highly durable yellow nylon skirt.</p>
+            <button onclick="orderOnWhatsApp('Mavis 350 Nylon Shuttles', '850')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Badminton" data-price="3400" data-rating="4.7">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Badminton Shoes">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Badminton | Victor</div>
+            <h5 class="product-title">P9200 Court Shoes</h5>
+            <div class="product-price">₹3,400</div>
+            <p class="small text-muted mb-3">Non-marking gum rubber outsoles for peak agility.</p>
+            <button onclick="orderOnWhatsApp('P9200 Court Shoes', '3400')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fitness (6 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="1500" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://contents.mediadecathlon.com/p2720115/k$e7a02b9ee16e1e9e77f0a9d35de269b8/cross-training-and-bodybuilding-hex-dumbbell-5-kg-black-corength-8603281.jpg?f=1920x0&format=auto" class="card-img-top" alt="Fitness">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | Decathlon</div>
+            <h5 class="product-title">Hex Dumbbells (5kg Set)</h5>
+            <div class="product-price">₹1,500</div>
+            <p class="small text-muted mb-3">Rubber-coated hex design to protect floors.</p>
+            <button onclick="orderOnWhatsApp('Hex Dumbbells 5kg Set', '1500')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="800" data-rating="4.6">
+        <div class="card product-card h-100">
+          <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_750,h_750/global/055124/02/fnd/IND/fmt/png/Reversible-Yoga-Mat-V1---5mm" class="card-img-top" alt="Yoga Mat">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | Decathlon</div>
+            <h5 class="product-title">Premium Yoga Mat</h5>
+            <div class="product-price">₹800</div>
+            <p class="small text-muted mb-3">6mm thick non-slip eco-friendly mat for home workouts.</p>
+            <button onclick="orderOnWhatsApp('Premium Yoga Mat', '800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="1200" data-rating="4.4">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.hz27_CavOur18F8V8uSiJgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Resistance Bands">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | Domyos</div>
+            <h5 class="product-title">Pro Resistance Bands Set</h5>
+            <div class="product-price">₹1,200</div>
+            <p class="small text-muted mb-3">Set of 5 color-coded bands with varying resistance levels.</p>
+            <button onclick="orderOnWhatsApp('Pro Resistance Bands Set', '1200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="450" data-rating="4.7">
+        <div class="card product-card h-100">
+          <img src="https://m.media-amazon.com/images/I/61XLlKn4UEL._SL1500_.jpg" class="card-img-top" alt="Push Up Bars">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | Domyos</div>
+            <h5 class="product-title">Ergo Push-up Bars</h5>
+            <div class="product-price">₹450</div>
+            <p class="small text-muted mb-3">Ergonomic grips to relieve wrist pressure during push-ups.</p>
+            <button onclick="orderOnWhatsApp('Ergo Push-up Bars', '450')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="350" data-rating="4.9">
+        <div class="card product-card h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.7Ub-wKuYGQTog1Dt9UJEvwHaJ4?w=1536&h=2048&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Skipping Rope">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | Decathlon</div>
+            <h5 class="product-title">Speed Skipping Rope</h5>
+            <div class="product-price">₹350</div>
+            <p class="small text-muted mb-3">Metallic wire rope with ball bearings for fast spinning.</p>
+            <button onclick="orderOnWhatsApp('Speed Skipping Rope', '350')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Fitness" data-price="18500" data-rating="4.1">
+        <div class="card product-card h-100">
+          <img src="https://m.media-amazon.com/images/I/610elKpvqDL._AC_.jpg" class="card-img-top" alt="Treadmill">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Fitness | PowerMax</div>
+            <h5 class="product-title">TDM-9x Home Treadmill</h5>
+            <div class="product-price">₹18,500</div>
+            <p class="small text-muted mb-3">Foldable space-saving design with LED heart rate monitor.</p>
+            <button onclick="orderOnWhatsApp('TDM-9x Home Treadmill', '18500')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footwear (5 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Footwear" data-price="4200" data-rating="4.2">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Sports Shoes">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Footwear | Nike</div>
+            <h5 class="product-title">Air Zoom Running Shoes</h5>
+            <div class="product-price">₹4,200</div>
+            <p class="small text-muted mb-3">Breathable mesh and highly responsive cushioning.</p>
+            <button onclick="orderOnWhatsApp('Air Zoom Running Shoes', '4200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Footwear" data-price="7500" data-rating="4.9">
+        <div class="card product-card h-100">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.lNQZiGMOmSfYglnCK-mYFQHaEy?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Adidas Ultraboost">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Footwear | Adidas</div>
+            <h5 class="product-title">Ultraboost Light 23</h5>
+            <div class="product-price">₹7,500</div>
+            <p class="small text-muted mb-3">Incredible energy return and sock-like comfort.</p>
+            <button onclick="orderOnWhatsApp('Ultraboost Light 23', '7500')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Footwear" data-price="4800" data-rating="4.6">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Puma Shoes">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Footwear | Puma</div>
+            <h5 class="product-title">Velocity Nitro 2</h5>
+            <div class="product-price">₹4,800</div>
+            <p class="small text-muted mb-3">Lightweight nitrogen-infused foam for maximum bounce.</p>
+            <button onclick="orderOnWhatsApp('Velocity Nitro 2', '4800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Footwear" data-price="8100" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="ASICS Shoes">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Footwear | ASICS</div>
+            <h5 class="product-title">Gel-Kayano 29</h5>
+            <div class="product-price">₹8,100</div>
+            <p class="small text-muted mb-3">Superior stability and support for overpronators.</p>
+            <button onclick="orderOnWhatsApp('Gel-Kayano 29', '8100')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Footwear" data-price="5200" data-rating="4.6">
+        <div class="card product-card h-100">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.hTdRkDLY4EC-LfWS3bkHFQHaEf?w=1240&h=752&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Reebok Shoes">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Footwear | Reebok</div>
+            <h5 class="product-title">Nano X2 Training</h5>
+            <div class="product-price">₹5,200</div>
+            <p class="small text-muted mb-3">Flat, durable sole perfect for heavy gym lifting.</p>
+            <button onclick="orderOnWhatsApp('Nano X2 Training', '5200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Accessories (4 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Accessories" data-price="1100" data-rating="4.2">
+        <div class="card product-card h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.a0ADaIXgzPLtEOo0fbELMAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Sports Bag">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Accessories | Puma</div>
+            <h5 class="product-title">Puma Sports Duffle Bag</h5>
+            <div class="product-price">₹1,100</div>
+            <p class="small text-muted mb-3">Spacious compartment with dedicated shoe pocket.</p>
+            <button onclick="orderOnWhatsApp('Puma Sports Duffle Bag', '1100')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Accessories" data-price="850" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://images.prodirectsport.com/ProductImages/Main/179913.jpg" class="card-img-top" alt="Water Bottle">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Accessories | Nike</div>
+            <h5 class="product-title">Nike HyperCharge Bottle</h5>
+            <div class="product-price">₹850</div>
+            <p class="small text-muted mb-3">Innovative slider button for one-handed opening.</p>
+            <button onclick="orderOnWhatsApp('Nike HyperCharge Bottle', '850')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Accessories" data-price="450" data-rating="4.0">
+        <div class="card product-card h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.yQL_YicB7bUXP7bujhehewHaHa?w=1200&h=1200&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Sweatband">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Accessories | Adidas</div>
+            <h5 class="product-title">Tennis Sweatband Set</h5>
+            <div class="product-price">₹450</div>
+            <p class="small text-muted mb-3">Highly absorbent terry loop fabric for intense games.</p>
+            <button onclick="orderOnWhatsApp('Tennis Sweatband Set', '450')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Accessories" data-price="1199" data-rating="4.5">
+        <div class="card product-card h-100">
+          <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Sports Cap">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Accessories | Under Armour</div>
+            <h5 class="product-title">UA Blitzing Cap</h5>
+            <div class="product-price">₹1,199</div>
+            <p class="small text-muted mb-3">Built-in sweatband wicks away sweat to keep you cool.</p>
+            <button onclick="orderOnWhatsApp('UA Blitzing Cap', '1199')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Basketball (2 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Basketball" data-price="1800" data-rating="4.7">
+        <div class="card product-card h-100">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.htwIX2pAB9soYhOXM3VIJAHaHg?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Basketball">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Basketball | Spalding</div>
+            <h5 class="product-title">NBA Official Ball</h5>
+            <div class="product-price">₹1,800</div>
+            <p class="small text-muted mb-3">Premium composite cover for excellent grip and control.</p>
+            <button onclick="orderOnWhatsApp('Spalding NBA Official Ball', '1800')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Basketball" data-price="2400" data-rating="4.6">
+        <div class="card product-card h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.NyLc2_0I1rn3uwxMEOjt1wHaHa?w=1300&h=1300&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Basketball Wilson">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Basketball | Wilson</div>
+            <h5 class="product-title">Evolution Indoor Game Ball</h5>
+            <div class="product-price">₹2,400</div>
+            <p class="small text-muted mb-3">Micro-fiber composite leather for an unmatched feel.</p>
+            <button onclick="orderOnWhatsApp('Wilson Evolution Game Ball', '2400')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tennis (2 items) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Tennis" data-price="8200" data-rating="4.9">
+        <div class="card product-card h-100">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.14T5JIuhNz3EcB4d1oEFiAHaGB?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Tennis Racket">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Tennis | Wilson</div>
+            <h5 class="product-title">Pro Staff 97 Racket</h5>
+            <div class="product-price">₹8,200</div>
+            <p class="small text-muted mb-3">Classically elegant, precision control for advanced players.</p>
+            <button onclick="orderOnWhatsApp('Wilson Pro Staff 97 Racket', '8200')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 product-item" data-category="Tennis" data-price="600" data-rating="4.3">
+        <div class="card product-card h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.x__bmglp92osS-UZDHvioAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Tennis Balls">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Tennis | Babolat</div>
+            <h5 class="product-title">Gold Championship Balls</h5>
+            <div class="product-price">₹600</div>
+            <p class="small text-muted mb-3">Pressurized 3-ball can, superior felt durability.</p>
+            <button onclick="orderOnWhatsApp('Babolat Championship Balls', '600')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Volleyball (1 item) -->
+      <div class="col-md-6 col-lg-3 product-item" data-category="Volleyball" data-price="1900" data-rating="4.1">
+        <div class="card product-card h-100">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.p1wAQDlSvnKIcVi1vQfY1wAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Volleyball">
+          <div class="card-body d-flex flex-column">
+            <div class="product-category">Volleyball | Mikasa</div>
+            <h5 class="product-title">MVA200 Pro Volleyball</h5>
+            <div class="product-price">₹1,900</div>
+            <p class="small text-muted mb-3">Official FIVB game ball standard, dimpled surface.</p>
+            <button onclick="orderOnWhatsApp('Mikasa MVA200 Volleyball', '1900')" class="btn btn-dark-yellove w-100 mt-auto"><i class="fab fa-whatsapp me-2"></i>Order Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h3 class="fw-bold" style="color: var(--primary-color);">YELLOVE SPORT</h3>
+          <p class="mt-3">Your ultimate destination for professional sports equipment with unbeatable prices and premium quality. Elevate your game with us!</p>
+          <div class="social-icons mt-3">
+            <a href="https://www.facebook.com/yellovesport"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/yellovesport"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/_._.nagaselvam._._/"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/919087981080"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="index.html">Home</a></li>
+            <li class="mb-2"><a href="products.html">All Products</a></li>
+            <li class="mb-2"><a href="about.html">About Us</a></li>
+            <li class="mb-2"><a href="contact.html">Contact Us</a></li>
+            <li class="mb-2"><a href="order.html">Place Order</a></li>
+            <li class="mb-2"><a href="track.html">Track Order</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5>Categories</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="categories.html">Cricket</a></li>
+            <li class="mb-2"><a href="categories.html">Football</a></li>
+            <li class="mb-2"><a href="categories.html">Badminton</a></li>
+            <li class="mb-2"><a href="categories.html">Fitness</a></li>
+            <li class="mb-2"><a href="categories.html">Shoes</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 mb-4">
+          <h5>Contact Info</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><i class="fas fa-map-marker-alt me-2" style="color: var(--primary-color);"></i> Kovilpatti, Thoothukudi, Tamil Nadu, India</li>
+            <li class="mb-3"><i class="fas fa-phone me-2" style="color: var(--primary-color);"></i> <a href="tel:+919087981080">9087981080</a></li>
+            <li class="mb-3"><i class="fab fa-whatsapp me-2" style="color: var(--primary-color);"></i> <a href="https://wa.me/919087981080">Click to Chat</a></li>
+            <li><i class="fas fa-envelope me-2" style="color: var(--primary-color);"></i> <a href="mailto:nagaselvam60@gmail.com">info@yellovesport.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="mt-4 border-light opacity-25">
+      <div class="text-center mt-3 pt-2">
+        <p class="mb-0">&copy; 2026 Yellove Sport Shop. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/919087981080" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
